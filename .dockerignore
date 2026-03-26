@@ -1,0 +1,41 @@
+# VCS
+.git
+.gitignore
+
+# Local build output / caches
+target/
+build/
+dist/
+out/
+
+# Logs
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Env / secrets (don’t bake these into images)
+.env
+.env.*
+*.pem
+*.key
+
+# Dependency caches (keep these out of the context)
+node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+
+# Test / coverage artifacts
+coverage/
+*.lcov
+
+# If you use Maven Wrapper, KEEP these (so don't ignore them):
+!mvnw
+!mvnw.cmd
+!.mvn/
